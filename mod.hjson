@@ -9,3 +9,4 @@ version: "0.1"
 displayName: "multiblock test"
 subtitle: "hi"
 dependencies: [multicrafter, multiblock]
+github: oleksiy1409liut/multiblock-example
