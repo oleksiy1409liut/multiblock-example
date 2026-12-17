@@ -1,0 +1,11 @@
+name: "multiblocktest"
+description: 
+''' 
+ok
+'''
+author: "oleskiy"
+minGameVersion: 160
+version: "0.1"
+displayName: "multiblock test"
+subtitle: "hi"
+dependencies: [multicrafter, multiblock]
