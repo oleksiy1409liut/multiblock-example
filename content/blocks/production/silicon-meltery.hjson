@@ -1,0 +1,25 @@
+# A plus-shaped factory. "shape" works with every Rect... type and replaces width and height.
+
+type: RectCrafter
+name: Silicon Meltery
+
+# Draw the block: one string per row, top row first, as it looks facing right.
+# X = part of the block, . = empty
+shape: [
+  "XXXX"
+  "XXXX"
+]
+# An L would be: ["X.", "X.", "XX"]     A U would be: ["X.X", "XXX"]
+
+craftTime: 120
+outputItem: silicon/5
+consumes: {
+  items: ["sand/8"]
+  power: 2
+}
+
+requirements: ["copper/200", "lead/80"]
+category: crafting
+
+# Optional sprite: sprites/blocks/plus-press.png, 96x96 pixels (size of the box around the shape),
+# with the empty corners transparent.
