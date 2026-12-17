@@ -6,9 +6,9 @@ name: Silicon Factory
 # Draw the block: one string per row, top row first, as it looks facing right.
 # X = part of the block, . = empty
 shape: [
-  ".XXX."
-  "XXXXX"
-  ".XXX."
+  "..XXX.."
+  ".XXXXX."
+  "..XXX.."
 ]
 # An L would be: ["X.", "X.", "XX"]     A U would be: ["X.X", "XXX"]
 
